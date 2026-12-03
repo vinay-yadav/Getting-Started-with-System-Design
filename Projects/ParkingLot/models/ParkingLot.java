@@ -7,7 +7,14 @@ public class ParkingLot extends BaseModel {
     private List<Gate> gates;
     private List<VehicleTypes> allowedVehicleTypes;
     private ParkingLotStatus parkingLotStatus;
+    private SlotAssignmentStrategyType slotAssignmentStrategy;
 
+    public SlotAssignmentStrategyType getSlotAssignmentStrategy() {
+        return slotAssignmentStrategy;
+    }
+    public void setSlotAssignmentStrategy(SlotAssignmentStrategyType slotAssignmentStrategy) {
+        this.slotAssignmentStrategy = slotAssignmentStrategy;
+    }
     public List<ParkingFloor> getParkingFloors() {
         return parkingFloors;
     }

@@ -1,6 +1,6 @@
 package Projects.ParkingLot.models;
 
-import java.sql.Date;
+import java.util.Date;
 
 public class Token extends BaseModel {
     private String number;
