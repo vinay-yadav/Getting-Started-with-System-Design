@@ -7,7 +7,7 @@
       "command": "DOCKER_CLI_HINTS=false docker run --rm -v \"${workspaceFolder}\":/app -w /app java-dev sh run-java.sh \"${relativeFile}\"",
       "group": { "kind": "build", "isDefault": true },
       "presentation": {
-        "reuseTerminalPanel": true,
+        "panel": "shared",
         "clear": true,
         "focus": true
       },
@@ -22,6 +22,17 @@
           "message": 4
         }
       }
+    },
+    {
+      "label": "Run Spring Boot in Docker",
+      "type": "shell",
+      "command": "DOCKER_CLI_HINTS=false docker run --rm -p 8080:8080 -v \"${workspaceFolder}\":/app -v \"$HOME/.m2\":/root/.m2 -w /app/Projects/BookMyShow/bookmyshow java-dev sh ./mvnw spring-boot:run",
+      "presentation": {
+        "panel": "shared",
+        "clear": true,
+        "focus": true
+      },
+      "problemMatcher": []
     }
   ]
 }
