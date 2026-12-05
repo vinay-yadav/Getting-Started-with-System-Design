@@ -3,5 +3,6 @@ package com.vinay.bookmyshow.models;
 public enum ShowSeatStatus {
     BOOKED,
     UNAVAILABLE,
-    EMPTY
+    EMPTY,
+    BLOCKED
 }

@@ -17,7 +17,7 @@ import lombok.Setter;
 @Entity
 public class Booking extends BaseModel {
     @Enumerated(EnumType.ORDINAL)
-    private BookingStatus bookBookingStatus;
+    private BookingStatus bookingStatus;
 
     // 1 : M : One booking will have many showSeats
     // M : 1 : One showSeat can be present in multiple booking -> cancellation can happend
