@@ -1,4 +1,11 @@
 /app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/BookmyshowApplication.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/controllers/BookingController.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/controllers/UserController.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/dtos/BookMovieRequestDTO.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/dtos/BookMovieResponseDTO.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/dtos/ResponseStatus.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/dtos/SignUpRequestDTO.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/dtos/SignUpResponseDTO.java
 /app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/models/BaseModel.java
 /app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/models/Booking.java
 /app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/models/BookingStatus.java
@@ -19,3 +26,11 @@
 /app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/models/ShowStatus.java
 /app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/models/Theater.java
 /app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/models/User.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/repositories/BookingRepository.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/repositories/ShowRepository.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/repositories/ShowSeatRepository.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/repositories/ShowSeatTypeRepository.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/repositories/UserRepository.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/services/BookingService.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/services/PriceCalculatorService.java
+/app/Projects/BookMyShow/bookmyshow/src/main/java/com/vinay/bookmyshow/services/UserService.java

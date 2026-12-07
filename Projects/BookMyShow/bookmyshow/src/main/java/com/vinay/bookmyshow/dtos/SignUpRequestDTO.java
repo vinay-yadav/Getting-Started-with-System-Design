@@ -1,9 +1,10 @@
 package com.vinay.bookmyshow.dtos;
 
 import lombok.Getter;
+import lombok.Setter;
 
 @Getter 
-@Setter
+@Setter 
 public class SignUpRequestDTO {
     private String email;
     private String password;
